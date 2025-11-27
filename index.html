@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora 2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Calculadora Apple</h1>
+    <div class="Calculadora">
+        <input type="text" disabled id="visor">
+        <div class=botoes>
+            
+            <button onclick="apagar()" class="bt-funcao">⌫</button>
+            <button onclick="limpar()" class="bt-funcao">AC</button>
+            <button onclick="porcentagem()" class="bt-funcao">%</button>
+            <button onclick="inserir ('/')" class="bt-operacoes">&#247 </button>
+
+            <button onclick="inserir ('7')">7</button>
+            <button onclick="inserir ('8')">8</Button>
+            <button onclick="inserir ('9')">9</button>
+            <button onclick="inserir ('*')" class="bt-operacoes">&#215</button>
+
+            <button onclick="inserir ('4')">4</button>
+            <button onclick="inserir ('5')">5</button>
+            <button onclick="inserir ('6')">6</button>
+            <button onclick="inserir ('-')" class="bt-operacoes">&#8722</button>
+
+            <button onclick="inserir ('1')">1</button>
+            <button onclick="inserir ('2')">2</button>
+            <button onclick="inserir ('3')">3</button>
+            <button onclick="inserir ('+')" class="bt-operacoes">&#43</button>
+            
+            <button onclick="trocarSinal()">+/-</button>
+            <button onclick="inserir ('0')">0</button>
+            <button onclick="inserir (',')">,</button>
+            <button onclick="igual()" class="bt-operacoes">&#61</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
